@@ -1,17 +1,16 @@
 # **Network Traffic Analysis with Wireshark**
 
 [Layers of OSI Model](https://www.geeksforgeeks.org/layers-of-osi-model/)
-[What Is Wireshark and How Is It Used?](https://www.comptia.org/content/articles/what-is-wireshark-and-how-to-use-it)
 
 + **Relevance**
     + For any IT professional knowing the process of data transfer from one host to another is vital in every day work. Without proper knowledge of data how can one know where to look or what they're looking at when they find it. The OSI reference model explains in detail what takes place at each layer.
 
 +  **Questions**
+
     + **What does “OSI” stand for?**
         + Open Systems Interconnection
 
-
-    + List the 7 layers of the OSI model and what each one is responsible for.
+    + **List the 7 layers of the OSI model and what each one is responsible for.**
         + Application 
             + Responsible for production and accessing of data.
         + Presentation
@@ -48,14 +47,27 @@
             + Bit Rate Control: bits per second
             + Syncronization of bits using internal clock established between both sender and reciever.
 
-    + Which layers are the “hardware layers”? What does that mean? 
+    + **Which layers are the “hardware layers”? What does that mean?** 
         + Hardware Layers are Physical, Data link, and Network.
         + They are the only layers that deal with data transmission through physical devices. 
 
-    + Which layers are the “software layers”? What does that mean?
+    + **Which layers are the “software layers”? What does that mean?**
         + Software Layers are: Session, Presentation, and Application
         + They are the only layers that deal with data transmission in a purely digital way.
-   
+
+[What Is Wireshark and How Is It Used?](https://www.comptia.org/content/articles/what-is-wireshark-and-how-to-use-it)
+
++  **Questions**
+    
+    + What is Wireshark?
+        + Wireshark is a data analysis tool. It shows data through out the layers.
+    + What is a packet?
+        + A packet is data send through the network layer.
+    + What 3 high-level things does Wireshark accomplish?
+        + Packet Capture
+        + Filtering
+        + Visualization
+            + Shows data and its information.
 
     
 ## **Things I want to know more about**
