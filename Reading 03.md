@@ -1,18 +1,23 @@
-# ****
+# **Network Segmentation**
 
 + **Relevance**
-    + 
+    + Understanding of networking and how to properly configure them in every way may not be such a big deal or the home user who relies on default settings, but for a small business to a behemoth like Apple, Google, or Meta it is essential. Configuring the network in segments will harden it, and protect data that shouldn't be accessed by the public or even a seperate department within the business.
+
 ## [What Is Network Segmentation and Why It Matters?](https://www.comptia.org/blog/security-awareness-training-network-segmentation)
 
 +  **Questions**
     + **In your own words, describe network segmentation.**
-        + 
+        + Network segementation is dividing your network into pieces for data protection.
+        + In other words it compartmentalizes the network allowing access to each compartent for users within or those who have permissions to do so from the outside.
     + **Network segmentation isn’t important as long as the network is using a well configured firewall. Do you agree? Why or why not?**
-        + 
+        + No, a firewall can be penetrated with skill and patience. 
+        + Firewall and segmentation should be used to harden your network as much as possible.
+        + A hacker might be able to break through one firewall, but when they hit another or realizes they can't access the data they want, maybe they'll just give up.
      + **What is a screened subnet?**
-        + 
+        + It is the public facing address' of a network
+        + Where the handshakes between your network, and outside hosts take place.
      + **Cameras, ID card scanners, locked doors and biometrics are just a few examples of what type of security?**
-        + 
+        + Traditional Physical Security.
     
 ## [CIDR Block Notation Explained in 2 Minutes](https://medium.com/@acropoiesis/cidr-block-notation-explained-in-2-minutes-1010ec0dbc15)
 
