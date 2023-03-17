@@ -18,7 +18,7 @@
             + Encryption, Translation, Compression.
         + Session
             + Resposible for establishing connections, sycning data, and controls dialog (half or full duplex)
-            + 
+            +  
         + Transport
             + Heart of the OSI model
             + Responsible for connecting hardware layers to software layers of the OSI model
@@ -68,7 +68,7 @@
         + Filtering
         + Visualization
             + Shows data and its information.
-
+            
     
 ## **Things I want to know more about**
 + If TCP/IP is the in place model why do we still talk about OSI.
