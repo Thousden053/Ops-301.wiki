@@ -3,7 +3,7 @@
 + **Relevance**
     + NAT was a huge step in networking because it found a solution to the IPv4 address limit.
     
-## [What Is Network Segmentation and Why It Matters?](https://www.comptia.org/blog/security-awareness-training-network-segmentation)
+## [Network Address Translation (NAT)](https://www.geeksforgeeks.org/network-address-translation-nat/)
 
 +  **Questions**
     + **What is the main purpose for implementing NAT on a network?**
