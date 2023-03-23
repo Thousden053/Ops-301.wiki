@@ -1,38 +1,21 @@
-# **Network Segmentation**
+# **Traffic Mirroring**
 
 + **Relevance**
     + 
-## [What Is Network Segmentation and Why It Matters?](https://www.comptia.org/blog/security-awareness-training-network-segmentation)
+## [How to capture network traffic? SPAN vs TAP](https://accedian.com/blog/capture-network-traffic-span-vs-tap/)
 
 +  **Questions**
-    + *****
+    + **What are the differences between SPAN and TAP?**
         + 
         + 
-    + *****
+    + **What types of network devices can support network traffic mirroring?**
         + 
         + 
         
-     + ****
+     + **How can network traffic mirroring be used for network security?**
         +  
         + 
-     + ****
-        + 
-    
-## [CIDR Block Notation Explained in 2 Minutes](https://medium.com/@acropoiesis/cidr-block-notation-explained-in-2-minutes-1010ec0dbc15)
-
-+  **Questions**
-    + *****
-        + 
-    + *****
-        + 
-    + *****
-        + 
-    + *****
-        + 
-        + 
-    + *****
-        + 
-        + 
+     + **Are there any legal or ethical considerations when using network traffic mirroring?**
         + 
     
 ## **Things I want to know more about**
