@@ -1,39 +1,22 @@
-# **Network Segmentation**
+# **Group Policy**
 
 + **Relevance**
     + 
-## [What Is Network Segmentation and Why It Matters?](https://www.comptia.org/blog/security-awareness-training-network-segmentation)
+## [What is a Group Policy and What Role Does It Play in Data Security?](https://www.lepide.com/blog/what-is-group-policy-gpo-and-what-role-does-it-play-in-data-security/)
 
 +  **Questions**
-    + *****
+    + **What role does Group Policy play in Windows Active Directory?**
         + 
         + 
-    + *****
+    + **Name and describe different ways GPOs can benefit security.**
         + 
         + 
-        
-     + ****
-        +  
+    + **How can the acronym “LSDOU” help you figure out which policies are in effect?**
         + 
-     + ****
         + 
+
     
-## [CIDR Block Notation Explained in 2 Minutes](https://medium.com/@acropoiesis/cidr-block-notation-explained-in-2-minutes-1010ec0dbc15)
 
-+  **Questions**
-    + *****
-        + 
-    + *****
-        + 
-    + *****
-        + 
-    + *****
-        + 
-        + 
-    + *****
-        + 
-        + 
-        + 
     
 ## **Things I want to know more about**
 + 

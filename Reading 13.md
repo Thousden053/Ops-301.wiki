@@ -1,39 +1,22 @@
-# **Network Segmentation**
+# **Active Directory**
 
 + **Relevance**
     + 
-## [What Is Network Segmentation and Why It Matters?](https://www.comptia.org/blog/security-awareness-training-network-segmentation)
+## [What is Active Directory?](https://www.cyberark.com/what-is/active-directory/)
 
 +  **Questions**
-    + *****
+    + **What exactly is “Active Directory” and are the key services it provides?**
         + 
         + 
-    + *****
+    + **What are the differences between a domain, forest, and tree in Active Directory?**
         + 
         + 
-        
-     + ****
-        +  
+    + **How can objects (e.g. users, devices) within a domain be grouped?**
         + 
-     + ****
         + 
-    
-## [CIDR Block Notation Explained in 2 Minutes](https://medium.com/@acropoiesis/cidr-block-notation-explained-in-2-minutes-1010ec0dbc15)
+    + **Explain the benefits of Active Directory, as you would to a family member.**
+        + 
+        + 
 
-+  **Questions**
-    + *****
-        + 
-    + *****
-        + 
-    + *****
-        + 
-    + *****
-        + 
-        + 
-    + *****
-        + 
-        + 
-        + 
-    
 ## **Things I want to know more about**
 + 
